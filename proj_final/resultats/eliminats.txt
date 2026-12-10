@@ -1,0 +1,1 @@
+1 files eliminades (buits no cobribles amb l'últim preu o columnes que comencen tard)
